@@ -1,0 +1,8 @@
+
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;}
+.col-12{grid-column:1 / -1;}
+.burger{display:none;}
+.menu{list-style:none;display:flex;gap:12px;margin:0;padding:0;}
+.menu a{color:var(--text);text-decoration:none;padding:6px 10px;border-radius:6px;font-weight:700;}
+.menu a:hover, .menu a:focus{background:rgba(42,157,143,0.06);}
+@media (max-width:768px){ .burger{display:inline-flex;} .menu{display:none;position:absolute;right:16px;top:60px;flex-direction:column;background:var(--neutral-100);padding:12px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,0.08);} }
